@@ -6,6 +6,7 @@ metadata:
     # rewrite-target 어노테이션은 그대로 유지합니다.
     nginx.ingress.kubernetes.io/rewrite-target: /
 spec:
+  ingressClassName: nginx
   # defaultBackend를 추가합니다.
   # 어떤 규칙과도 맞지 않는 요청이 들어올 경우, 기본적으로 hello-service로 보냅니다.
   # 이렇게 하면 '정문 주소'로만 접속해도 404 대신 페이지가 보입니다.
